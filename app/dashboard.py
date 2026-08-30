@@ -403,8 +403,5 @@ with tab3:
 
 # ── Footer ───────────────────────────────────────────────────────────────────────
 st.markdown("""
-<div class="app-footer">
-    Built by Tejas Jadhav &middot; ExperimentQ — Marketing A/B Testing &amp; Experimentation Platform<br>
-    Portfolio project for demonstration purposes.
-</div>
+
 """, unsafe_allow_html=True)
